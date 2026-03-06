@@ -1,0 +1,20 @@
+{
+  "name": "mui-x-21447-fix",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@mui/material": "^7.3.0",
+    "@mui/x-data-grid-premium": "^8.27.0",
+    "@mui/x-license": "^8.26.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.7.0"
+  }
+}
